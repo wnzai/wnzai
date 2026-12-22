@@ -14,7 +14,8 @@
   <a href="#selected-work">Selected work</a>&nbsp;&nbsp;/&nbsp;&nbsp;
   <a href="#selected-upstream-work">Open source</a>&nbsp;&nbsp;/&nbsp;&nbsp;
   <a href="#now">Current focus</a>&nbsp;&nbsp;/&nbsp;&nbsp;
-  <a href="#beyond-the-model">Beyond the model</a>
+  <a href="#beyond-the-model">Beyond the model</a>&nbsp;&nbsp;/&nbsp;&nbsp;
+  <a href="#contact">Contact</a>
 </p>
 
 <p align="center">
@@ -81,3 +82,8 @@ I am exploring physics-aware generative modeling and optimization for AI4S, alon
 I also care about visual explanation, clean interfaces, and concise technical writing. Research is easier to trust when another person can understand the assumptions, run the code, and see how it fails.
 
 Open to thoughtful collaboration around AI4S, generative systems, and reliable ML infrastructure.
+
+## Contact
+
+- **Personal / Open Source:** [wunianze666@gmail.com](mailto:wunianze666@gmail.com)
+- **Academic (XMU):** [19020242202603@stu.xmu.edu.cn](mailto:19020242202603@stu.xmu.edu.cn)
