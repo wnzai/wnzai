@@ -1,89 +1,39 @@
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/profile-header-mobile.svg" />
-    <img src="./assets/profile-header.svg" alt="Nianze Wu - AI for Science, generative systems, and open source" width="100%" />
-  </picture>
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/profile-header-mobile.svg" />
+  <img src="./assets/profile-header.svg" alt="Nianze Wu · Xiamen University · AI for Science and open source" width="100%" />
+</picture>
 
-<p align="center">
-  I study Information and Computing Science at Xiamen University.<br />
-  My interests sit where mathematical modeling, generative AI, and dependable software meet.
-</p>
+[Projects](#projects)　/　[Merged contributions](#merged-contributions)　/　[Contact](#contact)　/　[简体中文](README.zh-CN.md)
 
-<p align="center">
-  <a href="#selected-work">Selected work</a>&nbsp;&nbsp;/&nbsp;&nbsp;
-  <a href="#selected-upstream-work">Open source</a>&nbsp;&nbsp;/&nbsp;&nbsp;
-  <a href="#now">Current focus</a>&nbsp;&nbsp;/&nbsp;&nbsp;
-  <a href="#beyond-the-model">Beyond the model</a>&nbsp;&nbsp;/&nbsp;&nbsp;
-  <a href="#contact">Contact</a>
-</p>
+I study Information and Computing Science at Xiamen University. I work on generative models and numerical simulation, and build Rust tools you can try in a browser.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cpytorch%2Ccpp%2Cts%2Creact%2Ccloudflare&amp;theme=dark&amp;perline=6" />
-    <img src="https://skillicons.dev/icons?i=python%2Cpytorch%2Ccpp%2Cts%2Creact%2Ccloudflare&amp;theme=light&amp;perline=6" alt="Python, PyTorch, C++, TypeScript, React, and Cloudflare" />
-  </picture>
-</p>
+## Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><strong>AI for Science</strong><br /><sub>Physics-aware generation, mathematical modeling, and optimization.</sub></td>
-    <td width="50%" valign="top"><strong>Reliable AI systems</strong><br /><sub>Reproducibility, validation, failure handling, and security boundaries.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><strong>Product engineering</strong><br /><sub>Browser experiences, typed frontends, APIs, and cloud data paths.</sub></td>
-    <td width="50%" valign="top"><strong>Open-source quality</strong><br /><sub>Focused fixes, regression tests, and reviewable design decisions.</sub></td>
-  </tr>
-</table>
+### [Magpie-Rust](https://github.com/wnzai/magpie-rust)　·　Local gateway for coding agents
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/work-method-mobile.svg" />
-    <img src="./assets/work-method.svg" alt="A repeatable engineering loop: frame, build, stress, and explain" width="100%" />
-  </picture>
-</p>
+What happens when a provider rate-limits Claude Code or Codex halfway through a task? Route requests to a backup, set a budget, or pause the gateway from your phone.
 
-## Selected work
+**[Try the simulation ↗](https://wnzai.github.io/magpie-rust/#live-demo)**　 [Download](https://github.com/wnzai/magpie-rust/releases/latest)　 [First run](https://github.com/wnzai/magpie-rust/blob/main/docs/first-run.md)
 
-### [Xingma Qihang / 星码奇航](https://python.farly.me)
+| Project | Try it in your browser |
+| :--- | :--- |
+| **[UnRattle](https://github.com/wnzai/unrattle)** | [Convert a Rattle example](https://unrattle.pages.dev/playground/) into a Cargo project and inspect the migration report. |
+| **[PixelPatch](https://github.com/wnzai/pixelpatch)** | [Repair a photo locally](https://wnzai.github.io/pixelpatch/) with repeatable edits. |
+| **[Kerf3D](https://github.com/wnzai/kerf3d)** | [Model a part](https://wnzai.github.io/kerf3d/) and check printability before slicing. |
+| **[Parachute](https://github.com/wnzai/parachute)** | [Mask private details](https://wnzai.github.io/parachute/) in text and screenshots before sharing. |
 
-<table>
-  <tr>
-    <td valign="top"><strong>LEARNING SYSTEMS / RELIABILITY</strong><br /><br />A browser-based Python learning experience built around short lessons, real code execution, and observable progress. My contribution focused on dependable evaluation and the engineering quality of the public learning path.<br /><br /><a href="https://python.farly.me">Visit the public application</a></td>
-  </tr>
-</table>
+I also worked on [星码奇航](https://python.farly.me), a browser-based Python learning environment.
 
-## Selected upstream work
+## Merged contributions
 
-<table>
-  <tr>
-    <td valign="top"><strong><a href="https://github.com/invoke-ai/InvokeAI">InvokeAI</a></strong>&nbsp; <sub>SECURITY / PYTHON</sub><br />Closed two SSRF paths in external image downloads and injected HTTP sessions, backed by adversarial socket-level tests (<a href="https://github.com/invoke-ai/InvokeAI/pull/9525">#9525</a>, <a href="https://github.com/invoke-ai/InvokeAI/pull/9524">#9524</a>).</td>
-  </tr>
-  <tr>
-    <td valign="top"><strong><a href="https://github.com/huggingface/diffusers">Diffusers</a></strong>&nbsp; <sub>GENERATIVE AI / PYTHON</sub><br />Corrected required-input metadata for custom Mellon pipeline blocks and added focused regression coverage (<a href="https://github.com/huggingface/diffusers/pull/13888">#13888</a>).</td>
-  </tr>
-  <tr>
-    <td valign="top"><strong><a href="https://github.com/sktime/sktime">sktime</a></strong>&nbsp; <sub>ML INFRA / TYPING</sub><br />Migrated the multithreading capability to the typed tag registry while preserving lookup behavior (<a href="https://github.com/sktime/sktime/pull/10848">#10848</a>).</td>
-  </tr>
-  <tr>
-    <td valign="top"><strong><a href="https://github.com/sodadata/soda-core">Soda Core</a></strong>&nbsp; <sub>DATA / PRIVACY</sub><br />Prevented SQL Server connection parameter values from leaking into logs (<a href="https://github.com/sodadata/soda-core/pull/2762">#2762</a>).</td>
-  </tr>
-  <tr>
-    <td valign="top"><strong><a href="https://github.com/freeCodeCamp/freeCodeCamp">freeCodeCamp</a></strong>&nbsp; <sub>AST / JAVASCRIPT</sub><br />Replaced syntax-specific validation with AST inspection so declarations, expressions, and arrow functions follow the same curriculum rule (<a href="https://github.com/freeCodeCamp/freeCodeCamp/pull/69520">#69520</a>).</td>
-  </tr>
-</table>
+- **[Rea](https://github.com/morluto/rea/pull/2982)** · Added observed query parameter names to the analysis view and [preserved CLI JSON output](https://github.com/morluto/rea/pull/8871) when timing is enabled.
+- **[freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp/pull/69520)** · Fixed a factorial exercise that rejected valid arrow functions.
+- **[Diffusers](https://github.com/huggingface/diffusers/pull/14748)** · Corrected the learning-rate schedule for distributed Würstchen LoRA training.
+- **[InvokeAI](https://github.com/invoke-ai/InvokeAI/pull/10453)** · Added native MMDiT checkpoint loading for Stable Diffusion 3 and [fixed duplicate RAM accounting](https://github.com/invoke-ai/InvokeAI/pull/10252) for shared weights.
+- **[Newton](https://github.com/newton-physics/newton/pull/5959)** · Fixed in-place remeshing when the mesh loses vertices.
 
-## Now
-
-I am exploring physics-aware generative modeling and optimization for AI4S, alongside reliability and security in generative AI infrastructure. I prefer work that can be reproduced, tested under failure, and explained from a design decision to an observable result.
-
-## Beyond the model
-
-I also care about visual explanation, clean interfaces, and concise technical writing. Research is easier to trust when another person can understand the assumptions, run the code, and see how it fails.
-
-Open to thoughtful collaboration around AI4S, generative systems, and reliable ML infrastructure.
+[More merged pull requests ↗](https://github.com/pulls?q=is%3Apr+author%3Awnzai+is%3Amerged+is%3Apublic+-user%3Awnzai)
 
 ## Contact
 
-- **Personal / Open Source:** [wunianze666@gmail.com](mailto:wunianze666@gmail.com)
-- **Academic (XMU):** [19020242202603@stu.xmu.edu.cn](mailto:19020242202603@stu.xmu.edu.cn)
+[Open source · wunianze666@gmail.com](mailto:wunianze666@gmail.com)　/　[Academic · 19020242202603@stu.xmu.edu.cn](mailto:19020242202603@stu.xmu.edu.cn)
