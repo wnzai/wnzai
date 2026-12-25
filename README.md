@@ -17,7 +17,7 @@ What happens when a provider rate-limits Claude Code or Codex halfway through a 
 
 | Project | Try it in your browser |
 | :--- | :--- |
-| **[UnRattle](https://github.com/wnzai/unrattle)** | [Convert a Rattle example](https://unrattle.pages.dev/playground/) into a Cargo project and inspect the migration report. |
+| **[UnRattle](https://github.com/wnzai/unrattle)** | [Convert a Rattle example](https://wnzai.github.io/unrattle/playground/) into a Cargo project and inspect the migration report. |
 | **[PixelPatch](https://github.com/wnzai/pixelpatch)** | [Repair a photo locally](https://wnzai.github.io/pixelpatch/) with repeatable edits. |
 | **[Kerf3D](https://github.com/wnzai/kerf3d)** | [Model a part](https://wnzai.github.io/kerf3d/) and check printability before slicing. |
 | **[Parachute](https://github.com/wnzai/parachute)** | [Mask private details](https://wnzai.github.io/parachute/) in text and screenshots before sharing. |

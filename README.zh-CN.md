@@ -17,7 +17,7 @@ Claude Code 或 Codex 跑到一半被限流怎么办？可以让网关切换到�
 
 | 项目 | 在浏览器里试试 |
 | :--- | :--- |
-| **[UnRattle](https://github.com/wnzai/unrattle)** | [导入 Rattle 示例](https://unrattle.pages.dev/playground/)，导出 Cargo 工程，检查迁移报告。 |
+| **[UnRattle](https://github.com/wnzai/unrattle)** | [导入 Rattle 示例](https://wnzai.github.io/unrattle/playground/)，导出 Cargo 工程，检查迁移报告。 |
 | **[PixelPatch](https://github.com/wnzai/pixelpatch)** | [本地修图](https://wnzai.github.io/pixelpatch/)，同一套操作可重复使用。 |
 | **[Kerf3D](https://github.com/wnzai/kerf3d)** | [设计参数化零件](https://wnzai.github.io/kerf3d/)，切片前检查可打印性。 |
 | **[Parachute](https://github.com/wnzai/parachute)** | [给截图和文字打码](https://wnzai.github.io/parachute/)，再分享给 AI。 |
